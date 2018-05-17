@@ -1,3 +1,6 @@
+In `indigo-ui` run `yarn build-lib`.
+
+Then select one of the options bellow.
 
 ## Option 1 (preferred)
 
@@ -11,13 +14,9 @@ Steps:
 
 ## Option 2
 
-The process is much simpler now. You only need to build indigo-ui library.
+This is similar to Optioon 1, but without symlinks. 
 
-- in `indigo-ui` run `yarn build-lib`
-
-After this everything is prepared (same process applies for publishing to npm).
-
-1. in `kbc-ui` run `yarn remove @keboola/indigo-ui` (this should remove version from npm)
-2. in `kbc-ui` run `yarn add file://../indigo-ui` (alter this path if you need)
+1. (kbc-ui) `yarn remove @keboola/indigo-ui` (this should remove version from npm)
+2. (kbc-ui) `yarn add file://../indigo-ui` (alter this path if you need)
 
 to make step 2. faster you can completely remove `node_modules` in `indigo-ui`
